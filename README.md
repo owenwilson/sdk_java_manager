@@ -25,7 +25,7 @@ sdk version
 ---
 
 ## Install java
-
+ 
 > Java 17 LTS
 
 > Java 21 LTS
@@ -42,3 +42,9 @@ sdk install java 8.0.422-tem
 ```
 
 ## User version sdk
+
+- execute sdk use
+
+```sh
+sdk use java 11.0.24-tem
+```
